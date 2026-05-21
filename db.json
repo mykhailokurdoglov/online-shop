@@ -1,7 +1,7 @@
 {
   "users": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Admin",
       "email": "admin@test.com",
       "password": "123456"
@@ -9,7 +9,7 @@
   ],
   "products": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Wireless Headphones",
       "category": "Electronics",
       "price": 79.99,
@@ -17,7 +17,7 @@
       "description": "High quality wireless headphones with clear sound and long battery life."
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Smart Watch",
       "category": "Electronics",
       "price": 129.99,
@@ -25,7 +25,7 @@
       "description": "Modern smart watch with fitness tracking, notifications and stylish design."
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Backpack",
       "category": "Accessories",
       "price": 49.99,
@@ -33,7 +33,7 @@
       "description": "Comfortable backpack for everyday use, school, work and travel."
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Running Shoes",
       "category": "Sport",
       "price": 89.99,
@@ -42,5 +42,22 @@
     }
   ],
   "cart": [],
-  "orders": []
+  "orders": [
+    {
+      "items": [
+        {
+          "productId": "2",
+          "name": "Smart Watch",
+          "price": 129.99,
+          "image": "",
+          "quantity": 1,
+          "id": "25Mert7nogk"
+        }
+      ],
+      "total": "129.99",
+      "date": "22.05.2026, 00:08:52",
+      "id": "t6O5bcOH1Sg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
