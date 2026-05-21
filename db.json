@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@test.com",
+      "password": "123456"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 79.99,
+      "image": "",
+      "description": "High quality wireless headphones with clear sound and long battery life."
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch",
+      "category": "Electronics",
+      "price": 129.99,
+      "image": "",
+      "description": "Modern smart watch with fitness tracking, notifications and stylish design."
+    },
+    {
+      "id": 3,
+      "name": "Backpack",
+      "category": "Accessories",
+      "price": 49.99,
+      "image": "",
+      "description": "Comfortable backpack for everyday use, school, work and travel."
+    },
+    {
+      "id": 4,
+      "name": "Running Shoes",
+      "category": "Sport",
+      "price": 89.99,
+      "image": "",
+      "description": "Lightweight running shoes designed for comfort and performance."
+    }
+  ],
+  "cart": [],
+  "orders": []
+}
