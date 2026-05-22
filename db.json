@@ -5,6 +5,12 @@
       "name": "Admin",
       "email": "admin@test.com",
       "password": "123456"
+    },
+    {
+      "name": "misha",
+      "email": "mishakurdoglov5@gmail.com",
+      "password": "Angrybirds8*",
+      "id": "8Ljl4Koqzx0"
     }
   ],
   "products": [
