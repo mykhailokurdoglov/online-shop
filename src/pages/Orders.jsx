@@ -1,19 +1,34 @@
 import { useEffect, useState } from "react";
 
 function Orders() {
+  const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
   const [orders, setOrders] = useState([]);
 
   useEffect(() => {
-    fetch("http://localhost:3001/orders")
+    if (!currentUser) {
+      return;
+    }
+
+    fetch(`http://localhost:3001/orders?userId=${currentUser.id}`)
       .then((response) => response.json())
       .then((data) => setOrders(data))
       .catch((error) => console.log("Error loading orders:", error));
   }, []);
 
+  if (!currentUser) {
+    return (
+      <div>
+        <h1>My Orders</h1>
+        <p>Please log in to view your orders.</p>
+      </div>
+    );
+  }
+
   return (
     <div>
       <h1>My Orders</h1>
-      <p>Here you can see all created orders.</p>
+      <p>Here you can see your created orders.</p>
 
       {orders.length === 0 ? (
         <p>No orders yet.</p>

@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
 
 function Cart() {
+  const currentUser = JSON.parse(localStorage.getItem("currentUser"));
+
   const [cartItems, setCartItems] = useState([]);
   const [message, setMessage] = useState("");
 
   function loadCart() {
-    fetch("http://localhost:3001/cart")
+    if (!currentUser) {
+      return;
+    }
+
+    fetch(`http://localhost:3001/cart?userId=${currentUser.id}`)
       .then((response) => response.json())
       .then((data) => setCartItems(data))
       .catch((error) => console.log("Error loading cart:", error));
@@ -25,13 +31,23 @@ function Cart() {
       .catch((error) => console.log("Error removing item:", error));
   }
 
+  const totalPrice = cartItems
+    .reduce((sum, item) => sum + item.price * item.quantity, 0)
+    .toFixed(2);
+
   function createOrder() {
+    if (!currentUser) {
+      setMessage("Please log in to create an order.");
+      return;
+    }
+
     if (cartItems.length === 0) {
       setMessage("Your cart is empty.");
       return;
     }
 
     const order = {
+      userId: currentUser.id,
       items: cartItems,
       total: totalPrice,
       date: new Date().toLocaleString()
@@ -60,9 +76,14 @@ function Cart() {
       .catch((error) => console.log("Error creating order:", error));
   }
 
-  const totalPrice = cartItems
-    .reduce((sum, item) => sum + item.price * item.quantity, 0)
-    .toFixed(2);
+  if (!currentUser) {
+    return (
+      <div>
+        <h1>Shopping Cart</h1>
+        <p>Please log in to view your cart.</p>
+      </div>
+    );
+  }
 
   return (
     <div>
