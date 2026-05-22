@@ -282,3 +282,11 @@ body {
   min-height: 120px;
   resize: vertical;
 }
+.profile-card {
+  background: white;
+  max-width: 500px;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.07);
+}
