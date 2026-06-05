@@ -62,7 +62,7 @@ function ProductDetails() {
           <h1>{product.name}</h1>
           <p className="category">{product.category}</p>
           <p>{product.description}</p>
-          <h2>${product.price}</h2>
+          <p className="price">${product.price}</p>
 
           <button className="button" onClick={addToCart}>
             Add to cart

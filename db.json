@@ -11,6 +11,12 @@
       "email": "mishakurdoglov5@gmail.com",
       "password": "Angrybirds8*",
       "id": "8Ljl4Koqzx0"
+    },
+    {
+      "name": "George Orwell",
+      "email": "mihailkurdoglov7@gmail.com",
+      "password": "untouchable777",
+      "id": "JHmRcccc-RU"
     }
   ],
   "products": [
@@ -19,7 +25,7 @@
       "name": "Wireless Headphones",
       "category": "Electronics",
       "price": 79.99,
-      "image": "",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=300&fit=crop",
       "description": "High quality wireless headphones with clear sound and long battery life."
     },
     {
@@ -27,7 +33,7 @@
       "name": "Smart Watch",
       "category": "Electronics",
       "price": 129.99,
-      "image": "",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=300&fit=crop",
       "description": "Modern smart watch with fitness tracking, notifications and stylish design."
     },
     {
@@ -35,7 +41,7 @@
       "name": "Backpack",
       "category": "Accessories",
       "price": 49.99,
-      "image": "",
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
       "description": "Comfortable backpack for everyday use, school, work and travel."
     },
     {
@@ -43,11 +49,175 @@
       "name": "Running Shoes",
       "category": "Sport",
       "price": 89.99,
-      "image": "",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop",
       "description": "Lightweight running shoes designed for comfort and performance."
+    },
+    {
+      "id": "5",
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 999.99,
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400&h=300&fit=crop",
+      "description": "Powerful laptop for work and entertainment with fast processor and long battery life."
+    },
+    {
+      "id": "6",
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 59.99,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=300&fit=crop",
+      "description": "Portable bluetooth speaker with 360° sound and waterproof design."
+    },
+    {
+      "id": "7",
+      "name": "Smartphone",
+      "category": "Electronics",
+      "price": 699.99,
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400&h=300&fit=crop",
+      "description": "Latest smartphone with stunning display, powerful camera and all-day battery."
+    },
+    {
+      "id": "8",
+      "name": "Wireless Earbuds",
+      "category": "Electronics",
+      "price": 49.99,
+      "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=300&fit=crop",
+      "description": "True wireless earbuds with active noise cancellation and premium sound quality."
+    },
+    {
+      "id": "9",
+      "name": "Camera",
+      "category": "Electronics",
+      "price": 549.99,
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=400&h=300&fit=crop",
+      "description": "Mirrorless camera with 24MP sensor, 4K video and fast autofocus."
+    },
+    {
+      "id": "10",
+      "name": "Sunglasses",
+      "category": "Accessories",
+      "price": 34.99,
+      "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=400&h=300&fit=crop",
+      "description": "Stylish UV400 sunglasses with polarized lenses for outdoor activities."
+    },
+    {
+      "id": "11",
+      "name": "Leather Wallet",
+      "category": "Accessories",
+      "price": 29.99,
+      "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=300&fit=crop",
+      "description": "Slim genuine leather wallet with multiple card slots and RFID protection."
+    },
+    {
+      "id": "12",
+      "name": "Baseball Cap",
+      "category": "Accessories",
+      "price": 19.99,
+      "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=400&h=300&fit=crop",
+      "description": "Classic cotton baseball cap with adjustable strap, available in multiple colors."
+    },
+    {
+      "id": "13",
+      "name": "Yoga Mat",
+      "category": "Sport",
+      "price": 39.99,
+      "image": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=400&h=300&fit=crop",
+      "description": "Non-slip yoga mat with alignment lines, ideal for yoga, pilates and stretching."
+    },
+    {
+      "id": "14",
+      "name": "Water Bottle",
+      "category": "Sport",
+      "price": 24.99,
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=400&h=300&fit=crop",
+      "description": "Insulated stainless steel water bottle that keeps drinks cold 24h or hot 12h."
+    },
+    {
+      "id": "15",
+      "name": "Fitness Tracker",
+      "category": "Sport",
+      "price": 59.99,
+      "image": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=400&h=300&fit=crop",
+      "description": "Smart fitness band with heart rate monitor, step counter and sleep tracking."
+    },
+    {
+      "id": "16",
+      "name": "Classic T-Shirt",
+      "category": "Clothing",
+      "price": 22.99,
+      "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop",
+      "description": "Comfortable 100% cotton t-shirt with a relaxed fit, great for everyday wear."
+    },
+    {
+      "id": "17",
+      "name": "Denim Jacket",
+      "category": "Clothing",
+      "price": 74.99,
+      "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&h=300&fit=crop",
+      "description": "Classic denim jacket with a modern cut, perfect for casual outfits."
+    },
+    {
+      "id": "18",
+      "name": "Slim Fit Jeans",
+      "category": "Clothing",
+      "price": 54.99,
+      "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=400&h=300&fit=crop",
+      "description": "Slim fit stretch jeans with a clean look, comfortable for all-day wear."
+    },
+    {
+      "id": "19",
+      "name": "Coffee Mug",
+      "category": "Home",
+      "price": 14.99,
+      "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=400&h=300&fit=crop",
+      "description": "Ceramic coffee mug with ergonomic handle, microwave and dishwasher safe."
+    },
+    {
+      "id": "20",
+      "name": "Indoor Plant",
+      "category": "Home",
+      "price": 18.99,
+      "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=400&h=300&fit=crop",
+      "description": "Low-maintenance indoor plant that purifies air and adds a natural touch to any room."
+    },
+    {
+      "id": "21",
+      "name": "Table Lamp",
+      "category": "Home",
+      "price": 44.99,
+      "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=400&h=300&fit=crop",
+      "description": "Modern LED table lamp with adjustable brightness and warm/cool light modes."
     }
   ],
-  "cart": [],
-  "orders": [],
+  "cart": [
+    {
+      "userId": "8Ljl4Koqzx0",
+      "productId": "3",
+      "name": "Backpack",
+      "price": 49.99,
+      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
+      "quantity": 1,
+      "id": "EGq970xC3k4"
+    }
+  ],
+  "orders": [
+    {
+      "userId": "JHmRcccc-RU",
+      "items": [
+        {
+          "userId": "JHmRcccc-RU",
+          "productId": "3",
+          "name": "Backpack",
+          "price": 49.99,
+          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
+          "quantity": 1,
+          "id": "qbCBWwRH6XE"
+        }
+      ],
+      "total": "49.99",
+      "date": "6/5/2026, 7:20:08 AM",
+      "id": "RC4UhZZ9gDA"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }

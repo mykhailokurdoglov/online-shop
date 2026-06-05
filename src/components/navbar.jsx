@@ -1,7 +1,8 @@
-import { Link, useNavigate } from "react-router-dom";
+import { Link, useNavigate, useLocation } from "react-router-dom";
 
 function Navbar() {
   const navigate = useNavigate();
+  const location = useLocation();
   const currentUser = JSON.parse(localStorage.getItem("currentUser"));
 
   function logout() {
@@ -10,32 +11,36 @@ function Navbar() {
     window.location.reload();
   }
 
+  function isActive(path) {
+    return location.pathname === path ? { color: "#7c3aed", background: "#f5f3ff" } : {};
+  }
+
   return (
     <nav className="navbar">
-      <h2>Online Shop</h2>
+      <Link to="/" style={{ textDecoration: "none" }}>
+        <h2>🛍️ ShopZone</h2>
+      </Link>
 
       <div className="nav-links">
-        <Link to="/">Home</Link>
-        <Link to="/products">Products</Link>
+        <Link to="/" style={isActive("/")}>Home</Link>
+        <Link to="/products" style={isActive("/products")}>Products</Link>
 
         {currentUser && (
           <>
-            <Link to="/add-product">Add Product</Link>
-            <Link to="/cart">Cart</Link>
-            <Link to="/orders">Orders</Link>
-            <Link to="/profile">Profile</Link>
+            <Link to="/add-product" style={isActive("/add-product")}>Add Product</Link>
+            <Link to="/cart" style={isActive("/cart")}>🛒 Cart</Link>
+            <Link to="/orders" style={isActive("/orders")}>Orders</Link>
+            <Link to="/profile" style={isActive("/profile")}>Profile</Link>
           </>
         )}
 
         {!currentUser ? (
           <>
-            <Link to="/login">Login</Link>
-            <Link to="/register">Register</Link>
+            <Link to="/login" style={isActive("/login")}>Login</Link>
+            <Link to="/register" style={isActive("/register")}>Register</Link>
           </>
         ) : (
-          <button className="logout-button" onClick={logout}>
-            Logout
-          </button>
+          <button className="logout-button" onClick={logout}>Logout</button>
         )}
       </div>
     </nav>
