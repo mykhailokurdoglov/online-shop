@@ -60,7 +60,7 @@ npm run dev
 Run JSON Server in another terminal:
 
 ```bash
-npx json-server db.json --port 3001
+npm run server
 ```
 
 React app will run on:
@@ -80,8 +80,8 @@ http://localhost:3001
 You can use the default account:
 
 ```text
-Email: admin@test.com
-Password: 123456
+Email: demo@example.com
+Password: demo1234
 ```
 
 You can also create a new account using the registration page.

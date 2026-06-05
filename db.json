@@ -2,21 +2,9 @@
   "users": [
     {
       "id": "1",
-      "name": "Admin",
-      "email": "admin@test.com",
-      "password": "123456"
-    },
-    {
-      "name": "misha",
-      "email": "mishakurdoglov5@gmail.com",
-      "password": "Angrybirds8*",
-      "id": "8Ljl4Koqzx0"
-    },
-    {
-      "name": "George Orwell",
-      "email": "mihailkurdoglov7@gmail.com",
-      "password": "untouchable777",
-      "id": "JHmRcccc-RU"
+      "name": "Demo User",
+      "email": "demo@example.com",
+      "password": "demo1234"
     }
   ],
   "products": [
@@ -189,35 +177,7 @@
       "description": "Modern LED table lamp with adjustable brightness and warm/cool light modes."
     }
   ],
-  "cart": [
-    {
-      "userId": "8Ljl4Koqzx0",
-      "productId": "3",
-      "name": "Backpack",
-      "price": 49.99,
-      "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
-      "quantity": 1,
-      "id": "EGq970xC3k4"
-    }
-  ],
-  "orders": [
-    {
-      "userId": "JHmRcccc-RU",
-      "items": [
-        {
-          "userId": "JHmRcccc-RU",
-          "productId": "3",
-          "name": "Backpack",
-          "price": 49.99,
-          "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=300&fit=crop",
-          "quantity": 1,
-          "id": "qbCBWwRH6XE"
-        }
-      ],
-      "total": "49.99",
-      "date": "6/5/2026, 7:20:08 AM",
-      "id": "RC4UhZZ9gDA"
-    }
-  ],
+  "cart": [],
+  "orders": [],
   "$schema": "./node_modules/json-server/schema.json"
 }
