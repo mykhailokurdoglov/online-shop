@@ -1,6 +1,6 @@
 # Online Shop React App
 
-Online Shop is a mini e-commerce web application created with React.
+Online Shop is a mini web application created with React.
 Users can browse products, view product details, add products to cart, create orders, register, log in and manage their profile.
 
 ## Features
